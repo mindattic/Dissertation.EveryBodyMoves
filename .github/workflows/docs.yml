@@ -1,0 +1,18 @@
+# Publishes the paper to GitHub Pages: landing page, full text, PDF, Word, ePub, Markdown. The build lives once,
+# in the public repo Dissertation.Tools (docs/paper-site.md). After a change there: gh workflow run docs.yml
+name: docs
+
+on:
+  push:
+    branches: [main]
+    paths: ['**/chapters/**', '**/figures/**', '**/exports/**', '**/export.json', '**/academic.json', '.github/workflows/docs.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  paper:
+    uses: mindattic/Dissertation.Tools/.github/workflows/paper-pages.yml@main
