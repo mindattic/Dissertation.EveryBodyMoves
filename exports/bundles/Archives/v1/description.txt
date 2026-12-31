@@ -1,0 +1,3 @@
+How an evolution strategy can give each of many game characters, assembled from interchangeable parts, a movement of its own. The paper describes two systems: a kinematic walker whose hundred pairs of legs learned to walk, limp and run on random ground, and boxing robots that learn how the whole body goes with a punch from timings measured in motion capture, with one small table to serve bodies never trained. It claims no new algorithm, names the closest precedents, weighs the evidence against the approach, and shows from the stored parameters that the search learned what the score rewarded more than what each body needed. The results of the second case await measurement.
+
+Approximately 77 pages and 1 hr 36 min to read.

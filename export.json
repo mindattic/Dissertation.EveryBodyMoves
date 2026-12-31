@@ -1,0 +1,29 @@
+{
+  // MindAttic.Export bundle definition for the manuscript.
+  // Run: scripts\\export.ps1   (or: mindattic-export --config export.json)
+  "title": "Every Body Moves",
+  "subtitle": "Learning to Walk and to Punch by Evolution Strategy in Animated Bodies Built from Interchangeable Parts",
+  "author": "MindAttic",
+  "description": "How an evolution strategy can give each of many game characters, assembled from interchangeable parts, a movement of its own. The paper describes two systems: a kinematic walker whose hundred pairs of legs learned to walk, limp and run on random ground, and boxing robots that learn how the whole body goes with a punch from timings measured in motion capture, with one small table to serve bodies never trained. It claims no new algorithm, names the closest precedents, weighs the evidence against the approach, and shows from the stored parameters that the search learned what the score rewarded more than what each body needed. The results of the second case await measurement.",
+  "keywords": [
+    "evolution strategies",
+    "CMA-ES",
+    "sep-CMA-ES",
+    "cross-entropy method",
+    "procedural animation",
+    "character locomotion",
+    "modular characters",
+    "motion capture",
+    "boxing",
+    "reward misspecification"
+  ],
+  "sources": [ "chapters/*.md" ],
+  "outputDirectory": "exports/bundles",
+  "fileBaseName": "EVERY-BODY-MOVES",
+  "formats": [ "txt", "md", "docx", "pdf", "epub" ],
+  "profile": "letter",
+  "toc": true,
+  "docxPageNumbers": true,
+  "headingStyle": "em-dash",
+  "math": true
+}
